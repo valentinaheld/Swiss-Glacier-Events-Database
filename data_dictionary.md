@@ -25,13 +25,17 @@ One row per glacier.
 One row per ice avalanche event. One file per glacier.
 * **event_id** (integer): Unique number of the event (1, 2, 3, ...). Never reused.
 * **glacier_id** (text): Glacier where the event occurred; refers to `glacier_id` in glaciers.csv.
-* **sector** (text): Sector of the glacier where the event released. Sector definitions per glacier: to be added.
+* **sector** (integer): Sector of the glacier where the event released. 
 * **date_min** (date, YYYY-MM-DD): Earliest possible date of the event (last image before the event).
 * **date_max** (date, YYYY-MM-DD): Latest possible date of the event (first image after the event). Same as date_min if the date is known exactly.
-* **time_min** (time, HH:MM, UTC): Earliest possible time of the event, if captured by monitoring cameras.
-* **time_max** (time, HH:MM, UTC): Latest possible time of the event, if captured by monitoring cameras.
-* **magnitude_vol_m3** (number, m³): Estimated volume of the ice avalanche.
+* **time_min** (time, HH:MM, UTC): Time of the last image before the event.
+* **time_max** (time, HH:MM, UTC): Time of the first image after the event.
+* **height_px** (number, pixels): Height of the minimum bounding rectangle around the event in the camera image (image size 7952 × 5304 px).
+* **width_px** (number, pixels): Width of the minimum bounding rectangle around the event in the camera image.
+* **area_px** (number, pixels²): Area of the bounding rectangle, height_px × width_px.
+* **magnitude_vol_m3** (number, m³): Estimated volume.
+* **vol_min_m3** (number, m³): Lower volume estimate. 
 * **notes** (text): General observations, e.g. geometry of the release area before the event (wedge / slab).
 * **trigger_type** (text): Suspected mechanism controlling the release.
-* **image_reference** (text): File name of the camera image capturing the event.
+* **image_reference** (text): File name of the first camera image showing the event. 
 * **data_source** (text): Origin of the cataloged event (e.g. monitoring camera, Geoformer preliminary catalog, published literature).
