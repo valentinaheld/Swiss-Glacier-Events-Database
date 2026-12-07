@@ -10,8 +10,6 @@ The data and scripts belong to the project work *Ice avalanches at Weissmies: An
 data/
   metadata/glaciers.csv        one row per glacier
   weissmies/events.csv         one row per event
-  weissmies/rectangles/        bounding rectangles (*.svg) and peak lines (*_line.svg)
-  weather/raw/                 MeteoSwiss daily data (not included, see below)
 scripts/                       Python scripts for all calculations and figures
 data_dictionary.md             description of all fields
 ```
