@@ -10,6 +10,8 @@ The data and scripts belong to the project work *Ice avalanches at Weissmies: An
 data/
   metadata/glaciers.csv        one row per glacier
   weissmies/events.csv         one row per event
+  eiger/events.csv             one row per event
+  weisshorn/events.csv         one row per event
 scripts/                       Python scripts for all calculations and figures
 data_dictionary.md             description of all fields
 ```
