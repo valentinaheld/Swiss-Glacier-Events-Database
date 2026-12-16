@@ -39,7 +39,3 @@ Steps 1 and 2 need the SVG files of the rectangles and lines, which are stored t
 The MeteoSwiss daily data used in this work are included in `data/weather/raw/` (Source: MeteoSwiss, Open Government Data, CC BY 4.0).
 
 The camera images belong to GEOPRÆVENT AG and are not included. `fig_example_event.py` therefore only runs with the images in a folder `images/`. The outline figures of the glacier geometry were drawn by hand in Affinity.
-
-## License and citation
-
-Data: CC BY 4.0. Please cite as: Held, V. (2026): Swiss Glacier Events Database, https://github.com/valentinaheld/Swiss-Glacier-Events-Database
